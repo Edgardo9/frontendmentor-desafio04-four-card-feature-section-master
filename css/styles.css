@@ -29,7 +29,7 @@ body {
     background-color: var(--neutral-white);
     inline-size: clamp(6.25rem, 90vw, 80rem);
     margin-inline: auto;
-    padding: 0.9em;
+    padding: clamp(0.9em, 3vw, 1em);
     overflow: hidden;
 }
 
@@ -72,7 +72,7 @@ body {
 }
 
 .card__info {
-    padding: 1.5em;
+    padding: clamp(1.5em, 3vw, .8em);
     display: flex;
     flex-direction: column;
     box-shadow:  var(--shadow-value);
