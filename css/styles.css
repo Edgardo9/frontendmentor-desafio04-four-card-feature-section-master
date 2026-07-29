@@ -26,7 +26,7 @@ body {
 
 .main__container {
     background-color: var(--neutral-white);
-    inline-size: clamp(6.25rem, 90vw, 62.5rem);
+    inline-size: clamp(6.25rem, 90vw, 80rem);
     margin-inline: auto;
     padding: 0.9em;
     overflow: hidden;
