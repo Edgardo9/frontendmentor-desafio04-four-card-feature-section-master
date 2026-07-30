@@ -36,8 +36,8 @@ body {
 .info__container {
     inline-size: clamp(6.25rem, 78vw, 31.25rem);
     margin-inline: auto;
-    margin-block-start: 2.5em;
-    margin-block-end: 2.5em;
+    margin-block-start: clamp(2em, 5vw, 2.3rem);
+    margin-block-end: clamp(2em, 5vw, 2.3rem);
     display: flex;
     flex-direction: column;
     text-align: center;
@@ -55,11 +55,11 @@ body {
 }
 
 .info__paragraph {
-    margin-block-start: 1em;
+    margin-block-start: min(1em, 5vw);
 }
 
 .card__container {
-    margin-block: 2rem;
+    margin-block: min(2rem, 10vw);
     margin-inline: auto;
     inline-size: clamp(12.5rem, 78vw, 62.5rem);
     display: grid;
@@ -72,7 +72,7 @@ body {
 }
 
 .card__info {
-    padding: clamp(1.5em, 3vw, .8em);
+    padding: clamp(1em, 3vw, 1.5em);
     display: flex;
     flex-direction: column;
     box-shadow:  var(--shadow-value);
