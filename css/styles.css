@@ -91,7 +91,7 @@ body {
 
 .card__picture {
     inline-size: 3rem;
-    margin-block: .3em;
+    margin-block: min(.3em, 2vw);
     align-self: end;
 }
 
